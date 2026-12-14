@@ -18,6 +18,7 @@ A, Bx, BT = EX['A'], EX['B'], EX['tables']['btypes']
 
 VER = 'Ver-6.1'
 REL = 'v6.1.5'
+TOOL = 'v6.1.12'   # 대상 프로그램 판(2026-12-14) — 위 값은 본문 · 변경 내역의 화면 대응 판
 DATE = '2026-11-24'
 LAWDATE = '2026-10-13'   # 기술기준 별표 5 · KDS 원문 대조일(KDS 판 표기 2026은 2026-11-24 기계 2차 교차검증 — 웹 커밋 8fb652d · README 그대로)
 PDF = '급탕_사용자매뉴얼_Ver-6.1.pdf'
@@ -105,7 +106,7 @@ S = []
 S.append(f"""{EXTRA_CSS}<section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
 <p class="lead">{APP}은 건물 용도 · 사용인원 · 온도 조건을 넣으면 <b>1일 최대 급탕량</b> · <b>시간 최대 급탕량</b> · <b>보일러 필요 출력</b>을 산정하고 A4 산정서를 만듭니다. 온도 · 배관 기준은 {GOSI} 별표 5와 {KDS}를 따르고, 기준에 수치가 없는 용도별 원단위 · 시간최대계수 · 보일러 산정식은 <b>MANMIN 참고값</b>으로 표시합니다.</p>
 {K(T([
- ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({REL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
+ ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({TOOL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
  ['접속 주소', f'<a href="{APP_URL}" target="_blank" rel="noopener">manminkim-eng.github.io/Hot-Water-Supply-System</a>'],
  ['매뉴얼 판', f'<b>{VER}</b> (화면 표기와 같은 판 번호 — Ver-5.0에서 개정) · {DATE} · 계산서(A4) 그림 2026-12-14 갱신(v6.1.11) · 작성 김만민 건축사(㈜대성건축사사무소)'],
  ['내려받기', f'<a href="{PDF}" download>PDF(A4)</a> · <a href="../index.html">{APP} 열기</a>'],
