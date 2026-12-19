@@ -26,7 +26,7 @@ window.__ex=()=>{const R=window._calcResult;return {bt:R.btype.id,btNm:R.btype.n
   sum:[...document.querySelectorAll('.sum-bar .sum-item')].map(e=>e.textContent.trim())};};
 window.__tables=()=>({btypes:BUILDING_TYPES});`;
 const SHOTS=[
- {id:'s01_overview',pre:"__A()",clip:'viewport',m:[['.tab-bar-inner','작업 탭'],['.sum-bar','요약 스트립'],['#tab-calc .step-bar','진행 단계'],['card:프로젝트 정보','프로젝트 정보'],['card:STEP 1','STEP 1 건물 용도'],['card:STEP 2','STEP 2 사용인원'],['card:STEP 3','STEP 3 온도 조건'],['card:산정 입력 요약','산정 결과'],['.fab-wrap','초기화 · 사용 안내']]},
+ {id:'s01_overview',pre:"__A()",clip:'viewport',m:[['.tab-bar-inner','작업 탭'],['.sum-bar','요약 스트립'],['#tab-calc .step-bar','진행 단계'],['card:프로젝트 정보','프로젝트 정보'],['card:STEP 1','STEP 1 건물 용도'],['card:STEP 2','STEP 2 사용인원'],['card:STEP 3','STEP 3 온도 조건'],['card:산정 입력 요약','산정 결과'],['.fab-wrap > .fab-btn','초기화 · 사용 안내']]},
  {id:'s02_tabs',clip:'.hdr-shell',m:[['#tab-btn-calc','급탕량 · 출력 산정'],['#tab-btn-ref','기준값 참조표'],['#tab-btn-formula','산정 공식'],['#tab-btn-a4','A4 미리보기'],['.tb-manual','매뉴얼'],['.hdr-right','근거 기준']]},
  {id:'s03_project',clip:'card:프로젝트 정보',m:[['#projName','공사명'],['#projAuthor','작성자'],['#projDate','작성일']]},
  {id:'s04_btype',clip:'card:STEP 1',m:[['#btypeGrid','용도 12종(직접 입력 포함)'],['#btn_apartment','선택한 용도'],['#selectedBtype','선택 용도 · 1인 1일 급탕량']]},
